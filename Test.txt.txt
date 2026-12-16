@@ -1,6 +1,3 @@
 I am Master
 I am Payment
-i am login
-User1
-I am Prasanna
-I am attending automation testing course
+trying with new branch in the date of 16/12
